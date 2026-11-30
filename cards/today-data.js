@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261130-0C4S",
-  "uid": "RN-H-122",
+  "cardId": "RN-20261130-DV5E",
+  "uid": "RN-H-124",
   "type": "hadith",
   "title": "সুনানে আবু দাউদ",
-  "reference": "সুনানে আবু দাউদ : ৫০৮৮",
-  "category": "দৈনিক নিরাপত্তার দোয়া",
+  "reference": "সুনানে আবু দাউদ : ১৫২২",
+  "category": "ইবাদতে তাওফিকের দোয়া",
   "eventTag": "general",
-  "arabicText": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ العَلِيمُ",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি সকাল ও সন্ধ্যায় তিনবার এই দোয়া পড়বে, আসমান ও জমিনের কোনো বিপদ বা অনিষ্ট তার কোনো ক্ষতি করতে পারবে না।",
-  "layout": "royal-minimal",
+  "arabicText": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+  "banglaTranslation": "রাসূলুল্লাহ ﷺ মুয়াজ (রা.)-কে বললেন: প্রত্যেক সালাতের পর এই দোয়াটি পড়া কখনো ছাড়বে না—হে আল্লাহ! আপনার জিকির করতে, আপনার কৃতজ্ঞতা প্রকাশ করতে এবং সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন।",
+  "layout": "scenic-crimson-horizon",
   "theme": "royal-emerald",
-  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nبِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ العَلِيمُ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি সকাল ও সন্ধ্যায় তিনবার এই দোয়া পড়বে, আসমান ও জমিনের কোনো বিপদ বা অনিষ্ট তার কোনো ক্ষতি করতে পারবে না। ❞\n— [ সুনানে আবু দাউদ : ৫০৮৮ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nاللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ\n\n❝ রাসূলুল্লাহ ﷺ মুয়াজ (রা.)-কে বললেন: প্রত্যেক সালাতের পর এই দোয়াটি পড়া কখনো ছাড়বে না—হে আল্লাহ! আপনার জিকির করতে, আপনার কৃতজ্ঞতা প্রকাশ করতে এবং সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন। ❞\n— [ সুনানে আবু দাউদ : ১৫২২ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261130-0C4S.png",
-  "generatedAt": "2026-11-29T20:21:21.517Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261130-DV5E.png",
+  "generatedAt": "2026-11-30T07:46:35.702Z"
 };
