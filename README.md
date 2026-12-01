@@ -1,226 +1,165 @@
+<div align="center">
+
 # 🌙 Royal Noor — আলোর পথে প্রতিদিন
 
-### পবিত্র কোরআন ও সহীহ সুন্নাহর নূর ছড়িয়ে দেওয়ার স্বয়ংক্রিয় ইসলামিক প্ল্যাটফর্ম।
-**লাইভ ওয়েবসাইট:** [https://royal-technologies.github.io/Royal-Noor/](https://royal-technologies.github.io/Royal-Noor/)  
-**কারিগরি সহায়তায়:** [Royal Technologies](https://www.royaltechbd.com/)
+**পবিত্র কোরআন ও সহীহ সুন্নাহর নূর ছড়িয়ে দেওয়ার স্বয়ংক্রিয় ইসলামিক প্ল্যাটফর্ম**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen?logo=github&logoColor=white)](https://royal-technologies.github.io/Royal-Noor/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![Canvas](https://img.shields.io/badge/Renderer-1080%C3%971080%20PNG-E34F26)](https://github.com/Brooooooklyn/canvas)
-[![GitHub Actions](https://img.shields.io/badge/Automation-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![Website](https://img.shields.io/badge/Website-royaltechbd.com-D4AF37)](https://www.royaltechbd.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-093E2F?style=for-the-badge&logo=github&logoColor=white)](https://royal-technologies.github.io/Royal-Noor/)
+[![Content](https://img.shields.io/badge/Verified%20Database-483%20Items-1B4332?style=for-the-badge&logo=sqlite&logoColor=white)](database/items.json)
+[![Designs](https://img.shields.io/badge/Card%20Designs-200%20Variations-B8860B?style=for-the-badge)](templates/royal-card.js)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Automation](https://img.shields.io/badge/GitHub%20Actions-Automated-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](.github/workflows/daily-noor.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2D3748?style=for-the-badge)](LICENSE)
+
+<p>
+  <a href="https://royal-technologies.github.io/Royal-Noor/"><strong>🌐 লাইভ ওয়েব ডিরেক্টরি</strong></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="cards/today.png"><strong>🖼️ আজকের কার্ড (PNG)</strong></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="cards/today.json"><strong>📋 আজকের ডাটা (JSON)</strong></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://www.royaltechbd.com"><strong>🏢 Royal Technologies</strong></a>
+</p>
+
+</div>
 
 ---
 
-## 🌟 প্রজেক্টের পরিচিতি (Overview)
+## 🌟 আজকের লাইভ কার্ড ও পরিচিতি (Live Preview & Overview)
 
-**Royal Noor (রয়েল নূর)** হলো একটি সম্পূর্ণ স্বয়ংক্রিয় ইসলামিক কার্ড জেনারেশন প্ল্যাটফর্ম। এটি প্রতিদিন পবিত্র কোরআনের আয়াত, সহীহ হাদিস ও অনুপ্রেরণামূলক ইসলামিক নসিহত থেকে স্মার্ট রোটেশনের মাধ্যমে বাণী নির্বাচন করে চমৎকার **১০৮০×১০৮০ পিক্সেল** সোশ্যাল মিডিয়া পোস্ট কার্ড তৈরি করে। 
-
-* 🌐 **লাইভ ওয়েব ডিরেক্টরি:** [https://royal-technologies.github.io/Royal-Noor/](https://royal-technologies.github.io/Royal-Noor/)
-* 🏷️ **প্রতিষ্ঠাতা ও কারিগরি সহায়তা:** [Royal Technologies](https://www.royaltechbd.com/)
-
-এটি ফেসবুক, ইনস্টাগ্রাম, হোয়াটসঅ্যাপ স্ট্যাটাস ও অন্যান্য সোশ্যাল মিডিয়ায় সরাসরি পোস্ট করার জন্য প্রস্তুত ক্যাপশন ও মেটাডাটা সহ `today.png` এবং `today.json` আউটপুট দেয়।
+<table>
+  <tr>
+    <td width="370" align="center" valign="middle">
+      <a href="cards/today.png">
+        <img src="cards/today.png" width="340" alt="আজকের রয়েল নূর ইসলামিক কার্ড" />
+      </a>
+      <br />
+      <sub>📌 সর্বশেষ স্বয়ংক্রিয়ভাবে জেনারেটেড ১০৮০×১০৮০ কার্ড (<a href="cards/today.png">today.png</a> • <a href="cards/today.json">today.json</a>)</sub>
+    </td>
+    <td valign="top">
+      <p>
+        <strong>Royal Noor (রয়েল নূর)</strong> হলো একটি সম্পূর্ণ স্বয়ংক্রিয় ও আধুনিক ইসলামিক কনটেন্ট এবং কার্ড জেনারেশন প্ল্যাটফর্ম। এটি প্রতিদিন পবিত্র কোরআনের আয়াত ও সহীহ হাদিসের ৪৮৩টি যাচাইকৃত বাণী থেকে স্মার্ট রোটেশনের মাধ্যমে নির্বাচন করে নান্দনিক <strong>১০৮০×১০৮০ পিক্সেল</strong> সোশ্যাল মিডিয়া পোস্ট কার্ড তৈরি করে।
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>বৈশিষ্ট্য</th>
+            <th>বিবরণ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>🌐 <strong>লাইভ ডিরেক্টরি</strong></td>
+            <td><a href="https://royal-technologies.github.io/Royal-Noor/">royal-technologies.github.io/Royal-Noor</a></td>
+          </tr>
+          <tr>
+            <td>📚 <strong>যাচাইকৃত ভাণ্ডার</strong></td>
+            <td><strong>৪৮৩টি বাণী</strong> (২৩৭টি কোরআনের আয়াত + ২৪৬টি সহীহ হাদিস)</td>
+          </tr>
+          <tr>
+            <td>🎨 <strong>ডিজাইন বৈচিত্র্য</strong></td>
+            <td><strong>২০০টি কম্বিনেশন</strong> (২০টি লেআউট × ১০টি রাজকীয় থিম)</td>
+          </tr>
+          <tr>
+            <td>⏰ <strong>দৈনিক অটো-আপডেট</strong></td>
+            <td>প্রতিদিন ২ বার — সকাল <strong>০৬:০৫</strong> ও সন্ধ্যা <strong>০৬:০৫</strong> (BST)</td>
+          </tr>
+          <tr>
+            <td>📤 <strong>অটোমেশন রেডি</strong></td>
+            <td>সরাসরি ব্যবহারের জন্য <code>today.png</code> ও ক্যাপশনসহ <code>today.json</code></td>
+          </tr>
+          <tr>
+            <td>🏢 <strong>তত্ত্বাবধানে</strong></td>
+            <td><a href="https://www.royaltechbd.com">Royal Technologies</a> (কুষ্টিয়া, বাংলাদেশ)</td>
+          </tr>
+        </tbody>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## ✨ মূল সুবিধাসমূহ (Key Features)
 
-* 🕌 **ক্যালেন্ডার ও ইভেন্ট-বেসড এ্যাসাইনমেন্ট ইঞ্জিন:**
-  - **রমজানুল মোবারক স্পেশাল:** মাহে রমজানের পুরো ৩০ দিন স্বয়ংক্রিয়ভাবে সিয়াম, তারাবীহ, কদর ও তাকওয়া সংক্রান্ত বাণী প্রকাশিত হবে।
-  - **জুমু'আ স্পেশাল:** প্রতি শুক্রবার অগ্রাধিকার ভিত্তিতে জুমার ফজিলত, সূরা আল-কাহাফ ও দুরুদ শরীফের হাদিস পোস্ট হবে।
-  - **জিলহজ্জ ও অন্যান্য দিন:** কুরবানী, হজ ও সাধারণ দিনগুলোতে ধৈর্য, কৃতজ্ঞতা, নিয়ত ও উত্তম চরিত্রের বাণী সমভাবে চক্রাকারে আসবে।
-* 🗄️ **SQLite ডাটাবেজ ও স্মার্ট রোটেশন (৪০০টি বাণী):**
-  - ২০০টি বাছাইকৃত ছোট ও অর্থবহ পবিত্র কোরআনের আয়াত।
-  - ২০০টি সহীহ হাদিস সংকলন।
-  - ডাটাবেজে প্রতিটি বাণীর ব্যবহারের সংখ্যা (`used_count`) ও শেষ ব্যবহারের সময় (`last_used_at`) ট্র্যাক রাখা হয়, ফলে কোনো বাণী ঘন ঘন পুনরাবৃত্তি হয় না।
-* 🎨 **১০টি প্রিমিয়াম রয়েল থিম (সিরিয়াল রোটেশন):**
-  - **Royal Emerald:** গভীর পান্না সবুজ + স্বর্ণালী বর্ডার ও ক্যালিগ্রাফি।
-  - **Midnight Navy:** গভীর নীলকান্ত + গোল্ডেন অ্যাকসেন্ট।
-  - **Imperial Black:** কাবার গিলাফ অনুপ্রাণিত কালো মার্বেল ও উজ্জ্বল সোনা।
-  - **Warm Parchment:** ক্ল্যাসিক হস্তলিখিত মদিনা পাণ্ডুলিপির ভিন্টেজ আর্ট (লাইট থিম)।
-  - **Royal Maroon:** দামেস্ক ভেলভেট লাল ও উজ্জ্বল অ্যান্টিক গোল্ড।
-  - **Ottoman Turquoise:** ব্লু মস্ক ও তোপকাপি প্রাসাদের রাজকীয় ফিরোজা টাইলস।
-  - **Desert Amber:** আরব্য মরুভূমি সূর্যাস্ত, অ্যাম্বার ও জাফরান স্বর্ণ।
-  - **Amethyst Violet:** আত্মিক প্রশান্তিময় বেগুনি ও শ্যাম্পেন গোল্ড।
-  - **Andalusian Mihrab:** আন্দালুসীয় কর্ডোবা মেহরাব আর্চ স্থাপত্যের নকশা।
-  - **Classic Ivory:** শুভ্র আইভরি পেপার ও চারকোল সোনা (মডার্ন লাইট থিম)।
-* 🔤 **নিখুঁত আরবি ও বাংলা টাইপোগ্রাফি (জিরো গ্লিফ বক্স):**
-  - খাঁটি ক্যানভাস ভেক্টর জ্যামিতি (`drawIslamicStar`, `drawCrescentMoon`, `drawVectorQuote`) ব্যবহারের কারণে কোনো ডিভাইসে গ্লিফ বা বক্স (`□`) আসার সুযোগ নেই।
-  - হরকত ও ফন্ট প্রদর্শনের জন্য **Amiri** (আরবি) এবং **Hind Siliguri** (বাংলা) ফন্ট সংকলিত।
-* 📤 **সোশ্যাল শেয়ার ইঞ্জিন (Direct Card Share):**
-  - মোবাইল ও অ্যাপসে সরাসরি কার্ড ইমেজ শেয়ারিং (Web Share API)।
-  - ডেস্কটপে এক ক্লিকে ক্লিপবোর্ডে ইমেজ কপি (ফেসবুক/হোয়াটসঅ্যাপে `Ctrl+V` পেস্টের জন্য)।
-* 🛡️ **গিটহাব ৬০-দিনের ল্যাপস প্রিভেনশন (Keepalive Engine):**
-  - গিটহাবের নিয়ম অনুযায়ী ৬০ দিন নিষ্ক্রিয় থাকলে ক্রন শিডিউলার বন্ধ হয়ে যায়। রয়েল নূরে প্রতিদিনের অটো-কমিট ছাড়াও একটি ব্যাকআপ `keepalive.yml` রয়েছে যা প্রতি সপ্তাহে চেক করে ৬০ দিনের টাইমার স্বয়ংক্রিয়ভাবে রিসেট করে দেয়।
-* 🌐 **মডার্ন ওয়েব ইন্টারফেস (`index.html`):**
-  - তাৎক্ষণিক লাইভ সার্চ ও বিষয়ভিত্তিক ফিল্টারিং (রেসপনসিভ মাল্টি-লাইন)।
-  - ডার্ক ও লাইট মোড টগল (আই-ফ্রেন্ডলি কন্ট্রাস্ট)।
-  - প্রতিটি বাণীর আরবি ও বাংলা এক ক্লিকে কপি করার সুবিধা।
-  - যেকোনো বাণীর ১০৮০×১০৮০ ক্যানভাস প্রিভিউ ও সরাসরি ডাউনলোড।
+| ক্যাটাগরি | বিস্তারিত সুবিধা |
+|:---|:---|
+| 🕌 **স্মার্ট ক্যালেন্ডার ও উপলক্ষ ইঞ্জিন** | রমজান, জুমু'আ, ঈদুল ফিতর, ঈদুল আযহা, আরাফার দিন, আশুরা, মহররম, হিজরি নববর্ষ, শবে কদর, হজ ও উমরাহ এবং সোম-বৃহস্পতিবারের নফল রোজাসহ **১২টি বিশেষ উপলক্ষ** অনুযায়ী অগ্রাধিকার ভিত্তিতে বাণী নির্বাচন করে। |
+| 🗄️ **SQLite ডাটাবেজ ও রোটেশন** | ৪৮৩টি যাচাইকৃত বাণীর প্রতিটি এন্ট্রির `used_count` ও `last_used_at` ট্র্যাক করা হয়, ফলে কোনো বাণী অকারণে ঘন ঘন পুনরাবৃত্তি হয় না। |
+| 🎨 **২০০টি প্রিমিয়াম ক্যানভাস ডিজাইন** | **১০টি ইসলামিক আর্কিটেকচারাল ফ্রেম**, **১০টি শৈল্পিক সিনিক ব্যাকগ্রাউন্ড** এবং **১০টি রয়েল কালার থিমের** সমন্বয়ে প্রতিদিন স্বয়ংক্রিয়ভাবে র‍্যান্ডম ও বৈচিত্র্যময় ডিজাইন তৈরি হয়। |
+| 🔤 **নিখুঁত আরবি ও বাংলা টাইপোগ্রাফি** | অফলাইন **Amiri** (আরবি) ও **Hind Siliguri** (বাংলা) ফন্ট, ভেক্টর জ্যামিতিক নকশা এবং বাংলায় `(সা.)` সুরক্ষার ফলে যেকোনো প্ল্যাটফর্মে বক্স-মুক্ত (`□`) নিখুঁত রেন্ডারিং নিশ্চিত হয়। |
+| 🌐 **আধুনিক ওয়েব ইন্টারফেস** | [লাইভ ওয়েবসাইটে](https://royal-technologies.github.io/Royal-Noor/) তাৎক্ষণিক আরবি-বাংলা সার্চ, ১৫টি বিষয় ও ১২টি উপলক্ষের মাল্টি-সিলেক্ট ফিল্টার, ডার্ক/লাইট মোড এবং ব্রাউজারেই লাইভ কার্ড কাস্টমাইজারের সুবিধা। |
+| 📤 **এক-ক্লিকে শেয়ার ও ডাউনলোড** | মোবাইলে সরাসরি Web Share API শেয়ারিং এবং ডেস্কটপে এক ক্লিকে ক্লিপবোর্ডে কার্ড ইমেজ কপি (`Ctrl+V` রেডি) ও ১০৮০×১০৮০ PNG ডাউনলোড সুবিধা। |
 
----
+<details>
+<summary>🎨 <strong>২০০টি ডিজাইনের পূর্ণ তালিকা দেখুন (২০টি লেআউট × ১০টি রাজকীয় থিম)</strong></summary>
 
-## 📁 প্রজেক্ট স্ট্রাকচার (Project Structure)
+<br />
 
-```
-Royal Noor/
-├── index.html                  # সাধারণ দর্শকদের জন্য ভিউয়ার পেজ (Read-Only)
-├── admin.html                  # 🔒 লোকালহোস্ট অ্যাডমিন প্যানেল (Strict Localhost Only)
-├── package.json                # কনফিগারেশন ও স্ক্রিপ্টসমূহ
-├── .gitignore                  # গিট ইগনোর
-├── assets/
-│   ├── css/style.css           # আধুনিক রেসপনসিভ স্টাইল
-│   ├── js/app.js               # ফ্রন্টএন্ড ইন্টারেকশন ও রেন্ডারিং
-│   └── fonts/                  # অফলাইন ফন্ট (Amiri, Hind Siliguri)
-├── api/
-│   └── admin.php               # Laragon PHP লোকাল এপিআই
-├── database/
-│   ├── royal_noor.sqlite       # মূল SQLite ডাটাবেজ
-│   ├── schema.sql              # টেবিল ও ইনডেক্স স্ট্রাকচার
-│   ├── seed-data.json          # প্রাথমিক ৩১+ বাছাইকৃত বাণী
-│   ├── items.json              # ফ্রন্টএন্ডের জন্য অটো-সিঙ্ক JSON
-│   └── imports.json            # নতুন ডাটা বাল্ক আপলোডের ফাইল (ঐচ্ছিক)
-├── templates/
-│   └── royal-card.js           # ১০৮০×১০৮০ রয়েল ক্যানভাস ইঞ্জিন
-├── scripts/
-│   ├── admin-server.js         # লোকাল অ্যাডমিন সার্ভার (127.0.0.1)
-│   ├── db.js                   # SQLite ডাটাবেজ অ্যাডাপ্টার
-│   ├── init-db.js              # ডাটাবেজ ইনিশিয়ালাইজেশন
-│   ├── generate-noor.js        # আজকের কার্ড রেন্ডারিং ইঞ্জিন
-│   ├── import-data.js          # বাল্ক ডাটা ইমপোর্টার
-│   ├── setup-scheduler.ps1     # Windows টাস্ক শিডিউলার সেটআপ
-│   └── trigger-noor.ps1        # লোকাল শিডিউলার ট্রিগার
-├── cards/
-│   ├── today.png               # আজকের জেনারেটেড পোস্ট ইমেজ
-│   ├── today.json              # ক্যাপশন ও মেটাডাটা
-│   └── RN-YYYYMMDD-XXXX.png    # হিস্ট্রি আর্কাইভ
-└── .github/workflows/
-    ├── daily-noor.yml          # প্রতিদিন ফজরে ও সন্ধ্যায় অটো-জেনারেটর
-    └── keepalive.yml           # ৬০ দিন নিষ্ক্রিয়তা প্রতিরোধক
-```
+**🏛️ ১০টি ইসলামিক আর্কিটেকচারাল ফ্রেম:**
+1. মেহরাব আর্চ (`mihrab-arch`) — মসজিদের মেহরাব ও খিলান অনুপ্রাণিত স্থাপত্য ফ্রেম
+2. রাজকীয় মিনিমাল (`royal-minimal`) — আধুনিক সূক্ষ্ম গোল্ডেন লাইন ও মিনিমাল আর্কিটেকচার
+3. ইসলামিক রজেট ও মান্ডালা (`geometric-mandala`) — ১৬-কোণা ইসলামিক জ্যামিতিক রজেট ও নক্ষত্র
+4. মদিনা পাণ্ডুলিপি ফ্রেম (`illuminated-manuscript`) — প্রাচীন পাণ্ডুলিপি ও স্বর্ণালী কারতুশ
+5. অটোমান ইজনিক টাইলস (`iznik-tiles`) — অটোমান প্রাসাদ ও মসজিদের জ্যামিতিক টাইলস সীমানা
+6. রাজকীয় স্তম্ভ ও তোরণ (`architectural-pillars`) — দুই পাশের স্বর্ণস্তম্ভ ও উপরের রাজতোরণ
+7. হিলাল ও সেলিস্টিয়াল (`celestial-crescent`) — স্বর্ণালী অর্ধচন্দ্র ও তারকাময় আবহ
+8. আন্দালুসীয় আলহামব্রা (`alhambra-palace`) — বহু-খাঁজযুক্ত খিলান ও আরবীয় লতাপাতা
+9. আটকোণা মেডেলিয়ন (`octagram-medallion`) — চ্যাম্ফার্ড বর্ডার ও রুব-এল-হিজব সিল
+10. কাবার গিলাফ স্বর্ণসূত্র (`kiswah-gold-ribbon`) — গিলাফের অনুকরণে স্বর্ণলতা ফিতা ফ্রেম
 
----
+**🌄 ১০টি প্রাকৃতিক ও শৈল্পিক সিনিক ব্যাকগ্রাউন্ড:**
+11. গোধূলি বেলার পাহাড় (`scenic-mountain-twilight`)
+12. ভিন্টেজ কাবা পাণ্ডুলিপি (`scenic-kaaba-parchment`)
+13. কাঠের রেহাল ও কোরআন (`scenic-rehal-quran`)
+14. তারকাময় মরুভূমি (`scenic-desert-stars`)
+15. সোনালী সূর্যাস্ত মেঘমালা (`scenic-golden-clouds`)
+16. গোধূলি মসজিদ গম্বুজ (`scenic-mosque-dusk`)
+17. মদিনার শ্যামলিম প্রাঙ্গণ (`scenic-medina-sanctuary`)
+18. শুভ্র আইভরি ও সোনা (`scenic-alabaster-gold`)
+19. রক্তিম দামেস্ক দিগন্ত (`scenic-crimson-horizon`)
+20. কাবার কালো রেশম (`scenic-kiswah-night`)
 
-## 🚀 লোকাল রান ও কমান্ডসমূহ (Commands)
+**🎨 ১০টি রয়েল কালার থিম:**
+`Royal Emerald` (পান্না সবুজ) • `Midnight Navy` (নীলকান্ত) • `Imperial Black` (কাবার গিলাফ) • `Warm Parchment` (মদিনা ভিন্টেজ) • `Royal Maroon` (দামেস্ক মেরুন) • `Ottoman Turquoise` (ফিরোজা) • `Desert Amber` (মরু জাফরান) • `Amethyst Violet` (বেগুনি) • `Andalusian Olive` (অলিভ) • `Classic Ivory` (শুভ্র আইভরি)
 
-### ১. লোকাল অ্যাডমিন ড্যাশবোর্ড ওপেন করা:
-```bash
-npm run admin
-```
-> এটি ব্রাউজারে `http://localhost:3300/admin.html` ওপেন করবে। এখান থেকে আপনি সরাসরি SQLite ডাটাবেজে নতুন আয়াত বা হাদিস যুক্ত করতে ও ডিলিট করতে পারবেন।
-
-### ২. আজকের কার্ড জেনারেট করা:
-```bash
-npm run generate
-```
-
-### ৩. ডাটাবেজ ইনিশিয়ালাইজ / রিসেট:
-```bash
-npm run init-db
-```
-
----
-
-## 📥 নতুন আয়াত বা হাদিস যুক্ত করার নিয়ম
-
-গিটহাব বা লাইভ ওয়েব থেকে বহিরাগত কেউ ডাটাবেজ পরিবর্তন করতে পারবে না। শুধুমাত্র আপনি আপনার লোকালহোস্ট থেকে ডাটা যুক্ত করতে পারবেন:
-
-### পদ্ধতি ১: লোকাল অ্যাডমিন প্যানেল থেকে (সবচেয়ে সহজ)
-1. টার্মিনালে রান করুন:
-   ```bash
-   npm run admin
-   ```
-   (অথবা লারাগনে সরাসরি `http://localhost/Github/Royal%20Noor/admin.html` ওপেন করুন)
-2. সুন্দর ফর্মে নতুন হাদিস বা আয়াতের আরবি, বাংলা ও তথ্য দিয়ে **"সংরক্ষণ করুন"** চাপুন।
-3. সরাসরি আপনার লোকাল SQLite ডাটাবেজে যুক্ত হয়ে যাবে!
-
-### পদ্ধতি ২: বাল্ক JSON ইমপোর্ট
-1. `database/imports.json` ফাইলে নতুন আয়াত বা হাদিসের অ্যারে পেস্ট করুন:
-   ```json
-   [
-     {
-       "type": "quran",
-       "title": "সূরা আল-ইমরান",
-       "reference": "সূরা আল-ইমরান : ১৩৯",
-       "arabic_text": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
-       "bangla_translation": "তোমরা হতাশ হয়ো না এবং দুঃখ করো না। তোমরাই বিজয়ী হবে, যদি তোমরা প্রকৃত মুমিন হও।",
-       "category": "ধৈর্য ও বিজয়",
-       "event_tag": "general"
-     }
-   ]
-   ```
-2. টার্মিনালে রান করুন:
-   ```bash
-   npm run import
-   ```
+</details>
 
 ---
 
 ## 🤖 সোশ্যাল মিডিয়া অটোমেশন গাইড (Social Media Automation Guide)
 
-যেকোনো ব্যক্তি, প্রতিষ্ঠান বা সোশ্যাল মিডিয়া ম্যানেজার এই রিপোজিটরির লাইভ আপডেট করা ফাইল ২টি ব্যবহার করে সম্পূর্ণ বিনামূল্যে এবং স্বয়ংক্রিয়ভাবে ফেসবুক পেজ, ইনস্টাগ্রাম, হোয়াটসঅ্যাপ চ্যানেল, টেলিগ্রাম বা এক্সে (টুইটার) প্রতিদিন নূরানি ইসলামিক পোস্ট শিডিউল করতে পারবেন।
+যেকোনো ব্যক্তি, প্রতিষ্ঠান বা সোশ্যাল মিডিয়া ম্যানেজার নিচের লাইভ URL দুটি ব্যবহার করে সম্পূর্ণ বিনামূল্যে এবং স্বয়ংক্রিয়ভাবে ফেসবুক পেজ, ইনস্টাগ্রাম, টেলিগ্রাম বা হোয়াটসঅ্যাপ চ্যানেলে প্রতিদিন ইসলামিক পোস্ট প্রকাশ করতে পারবেন।
 
-### 📌 লাইভ সোর্স ফাইল লিঙ্কসমূহ (Raw URLs):
-* 🖼️ **আজকের পোস্ট রেডি ইমেজ (১০৮০×১০৮০ PNG):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.png](https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.png)  
-  *(GitHub ভিউ: [cards/today.png](https://github.com/Royal-Technologies/Royal-Noor/blob/main/cards/today.png) | ওয়েব CDN: `https://royal-technologies.github.io/Royal-Noor/cards/today.png`)*
+### 📌 লাইভ সোর্স লিঙ্কসমূহ (Direct Endpoints)
 
-* 📋 **আজকের পোস্ট ক্যাপশন ও মেটাডাটা (JSON):**  
-  [https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json](https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json)  
-  *(GitHub ভিউ: [cards/today.json](https://github.com/Royal-Technologies/Royal-Noor/blob/main/cards/today.json))*
+| রিসোর্স | সরাসরি URL (Raw / CDN) |
+|:---|:---|
+| 🖼️ **আজকের পোস্ট ইমেজ (1080×1080 PNG)** | `https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.png` |
+| 🌐 **GitHub Pages CDN ইমেজ** | `https://royal-technologies.github.io/Royal-Noor/cards/today.png` |
+| 📋 **আজকের ক্যাপশন ও মেটাডাটা (JSON)** | `https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json` |
 
----
+### ⏰ স্বয়ংক্রিয় আপডেট ও পোস্টিং সময়সূচি
 
-### ⏰ স্বয়ংক্রিয় আপডেট সময় ও শিডিউল পোস্টিং গাইডলাইন
-
-গিটহাব অ্যাকশনসের মাধ্যমে ফাইল ২টি **প্রতিদিন ২ বার** স্বয়ংক্রিয়ভাবে নতুন বাণী ও নতুন ডিজাইনে আপডেট হয়:
-
-| আপডেট স্লট | বাংলাদেশ সময় (BST / UTC+6) | আন্তর্জাতিক সময় (GMT / UTC) | অটোমেশন শিডিউল পোস্টিংয়ের আদর্শ সময় |
+| আপডেট স্লট | GitHub Actions আপডেট (BST / UTC+6) | আন্তর্জাতিক সময় (UTC) | সোশ্যাল পোস্টিংয়ের আদর্শ সময় |
 |:---|:---|:---|:---|
-| **১ম আপডেট (সকাল)** | **সকাল ০৬:০০ টা** | **00:00 (12:00 AM) GMT** | **সকাল ০৮:০০ টা BST (02:00 GMT)** |
-| **২য় আপডেট (সন্ধ্যা)** | **সন্ধ্যা ০৬:০০ টা** | **12:00 (12:00 PM) GMT** | **রাত ০৮:০০ টা BST (14:00 GMT)** |
+| 🌅 **১ম আপডেট (সকাল)** | **সকাল ০৬:০৫ টা** | `00:05 UTC` | **সকাল ০৮:০০ টা BST** (`02:00 UTC`) |
+| 🌇 **২য় আপডেট (সন্ধ্যা)** | **সন্ধ্যা ০৬:০৫ টা** | `12:05 UTC` | **রাত ০৮:০০ টা BST** (`14:00 UTC`) |
 
 > [!TIP]
-> **কেন সকাল ৮টা ও রাত ৮টায় শিডিউল করবেন?**  
-> ফাইলটি সকাল ৬টায় আপডেট সম্পন্ন হওয়ার পর **সকাল ৮:০০ টায়** পোস্ট করলে এবং সন্ধ্যা ৬টায় আপডেট সম্পন্ন হওয়ার পর **রাত ৮:০০ টায়** পোস্ট করলে সোশ্যাল মিডিয়া প্ল্যাটফর্মগুলোতে (Facebook & Instagram) সবচেয়ে বেশি মানুষের কাছে পৌঁছায় (Peak Engagement Time)।
+> **Make.com / Zapier দিয়ে সহজে অটো-পোস্ট:**
+> 1. `HTTP` মডিউল দিয়ে `https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json` ফেচ করুন (`Parse response: Yes`)।
+> 2. ডুপ্লিকেট পোস্ট এড়াতে Data Store-এ কী (Key) হিসেবে `{{1.data.cardId}}` ব্যবহার করুন।
+> 3. Facebook Pages / Instagram / Telegram মডিউলে **Photo URL** হিসেবে `{{1.data.imageUrl}}` এবং **Caption** হিসেবে `{{1.data.caption}}` ম্যাপ করুন।
 
----
+<details>
+<summary>🐍 <strong>Python Auto-Poster উদাহরণ কোড দেখুন (Facebook Graph API)</strong></summary>
 
-### 🎨 ২০০টি ভিন্ন ডিজাইনের জাদু (Visual Diversity)
-* **১০টি ইসলামিক আর্কিটেকচারাল ফ্রেম:** মেহরাব আর্চ, রাজকীয় মিনিমাল, ইসলামিক রজেট, মদিনা পাণ্ডুলিপি, অটোমান ইজনিক টাইলস, রাজকীয় স্তম্ভ, হিলাল ও তারকা, আন্দালুসীয় আলহামব্রা, আটকোণা মেডেলিয়ন এবং কাবার গিলাফ স্বর্ণসূত্র ফিতা।
-* **১০টি প্রাকৃতিক ও শৈল্পিক সিনিক ব্যাকগ্রাউন্ড:** 
-  1. *গোধূলি বেলার পাহাড় (Mountain Twilight)* — গোলাপী ও বেগুনি গোধূলি আকাশ ও দূর পাহাড়ের স্তরীভূত ছায়া
-  2. *ভিন্টেজ কাবা পাণ্ডুলিপি (Kaaba Vintage Sketch)* — প্রাচীন পাণ্ডুলিপির ওপর পবিত্র কাবা শরীফ ও মিনারের শৈল্পিক স্কেচ
-  3. *কাঠের রেহাল ও কোরআন (Rehal & Quran Studio)* — কাঠের রেহালে উন্মুক্ত পবিত্র কোরআন ও আধুনিক মিনিমালিস্ট ফ্রেম
-  4. *তারকাময় মরুভূমি (Desert Dunes & Stars)* — গভীর রাতের তারকাময় আকাশ ও আলোকিত মরু বালিয়াড়ি
-  5. *সোনালী সূর্যাস্ত মেঘমালা (Golden Sunset Clouds)* — গোধূলির সোনালী সূর্যরশ্মি ও মোহময় মেঘমালার আবহ
-  6. *গোধূলি মসজিদ গম্বুজ (Mosque Dome at Dusk)* — নীল গোধূলি আকাশে মহিমান্বিত মসজিদ গম্বুজ ও মিনারের অবয়ব
-  7. *মদিনার শ্যামলিম প্রাঙ্গণ (Medina Emerald Sanctuary)* — মদিনার শ্যামলিম আবহ, সোনালী নূর ও পবিত্র জ্যামিতিক আভা
-  8. *শুভ্র আইভরি ও সোনা (Alabaster Minimal Gold)* — শুভ্র শ্বেতশুভ্র ব্যাকগ্রাউন্ড ও সূক্ষ্ম ২৪ ক্যারেট স্বর্ণালী কারুকাজ
-  9. *রক্তিম দামেস্ক দিগন্ত (Crimson Dusk Horizon)* — গোধূলির রক্তিম দিগন্ত ও দূর খেজুরবাগানের ছায়াময় দৃশ্য
-  10. *কাবার কালো রেশম (Kiswah Midnight Silk)* — কাবার গিলাফের খাঁটি কালো রেশম ও সোনালী হরফের এমব্রয়ডারি
-* **১০টি রাজকীয় কালার থিম:** পান্না সবুজ, গভীর নীলকান্ত, কাবার গিলাফ সোনা, মদিনা ভিন্টেজ, দামেস্ক মেরুন, ফিরোজা, মরু জাফরান, বেগুনি, অলিভ ও শুভ্র আইভরি।
-* **মোট ২০০টি কম্বিনেশন (২০×১০):** ২০টি বৈচিত্র্যময় কাঠামো/সিনিক ব্যাকগ্রাউন্ডের সাথে ১০টি রাজকীয় কালার থিম সমন্বয় করে মোট ২০০টি কম্বিনেশন তৈরি করা হয়েছে। ফলে আপনার সোশ্যাল মিডিয়া পেজে কখনোই একঘেয়েমি আসবে না; প্রতিটি পোস্ট সম্পূর্ণ ভিন্ন রূপ ও অনন্য সৌন্দর্য নিয়ে প্রকাশিত হবে।
-
----
-
-### 🛠️ অটোমেশন বাস্তবায়নের উপায়সমূহ (How to Set Up)
-
-#### পদ্ধতি ১: Make.com / Zapier দিয়ে (No-Code, সবচেয়ে সহজ)
-1. **Trigger:** `HTTP / Webhook` বা `Schedule` মডিউল ব্যবহার করে প্রতিদিন সকাল ০৭:৫০ এবং রাত ০৭:৫০-এ `https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json` থেকে JSON ফেচ করুন।
-2. **Action:** Facebook Pages / Instagram Business / Telegram / Buffer মডিউল যুক্ত করুন:
-   - **Photo URL:** `{{data.imageUrl}}`
-   - **Caption:** `{{data.caption}}`
-3. সেভ করে সক্রিয় করে দিন। ব্যস! প্রতিদিন নির্ধারিত সময়ে স্বয়ংক্রিয় পোস্ট হতে থাকবে।
-
-#### পদ্ধতি ২: পাইথন স্ক্রিপ্ট / ক্রনজব দিয়ে (Python Auto-Poster)
 ```python
 import requests
 
 # ১. আজকের ক্যাপশন ও ইমেজ ফেচ
-res = requests.get("https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json")
+res = requests.get("https://raw.githubusercontent.com/Royal-Technologies/Royal-Noor/main/cards/today.json", timeout=15)
 data = res.json()
 
 caption = data["caption"]
@@ -236,27 +175,134 @@ payload = {
     "message": caption,
     "access_token": access_token
 }
-response = requests.post(post_url, data=payload)
+response = requests.post(post_url, data=payload, timeout=30)
 print("Facebook Post Response:", response.json())
 ```
 
----
+</details>
 
 ---
 
-### 💼 কাস্টম সোশ্যাল অটোমেশন ও টেকনিক্যাল সাপোর্ট প্রয়োজন? (Hire Us)
+## 🚀 লোকাল রান ও প্রজেক্ট স্ট্রাকচার (Quick Start & Architecture)
 
-আপনার ফেসবুক পেজ, ইনস্টাগ্রাম, লিঙ্কডইন বা টেলিগ্রাম চ্যানেলে সম্পূর্ণ স্বয়ংক্রিয়ভাবে প্রতিদিন ইসলামিক কার্ড বা যেকোনো ধরনের বিজনেস কনটেন্ট শিডিউলিং ও অটো-পোস্টিং সিস্টেম সেটআপ করতে চান? অথবা আপনার প্রতিষ্ঠানের জন্য কাস্টম **Make.com**, **Zapier**, **পাইথন বট** বা **এআই অটোমেশন** তৈরি করাতে চান?
+```bash
+# ১. ডিপেন্ডেন্সি ইনস্টল
+npm install
 
-আমরা আপনার জন্য সম্পূর্ণ কাস্টমাইজড সমাধান তৈরি করে দিতে প্রস্তুত!
+# ২. লোকাল অ্যাডমিন ড্যাশবোর্ড ওপেন (http://127.0.0.1:3300/admin.html)
+npm run admin
 
-👉 **আমাদের সাথে যোগাযোগ করুন:**
-* 🌐 **অফিসিয়াল ওয়েবসাইট:** [Royal Technologies (www.royaltechbd.com)](https://www.royaltechbd.com/)
-* 💼 **সার্ভিসসমূহ:** ফেসবুক ও সোশ্যাল মিডিয়া অটো-পোস্টিং, এআই কনটেন্ট ও ইমেজ জেনারেটর, ক্লাউড বট, কাস্টম সফটওয়্যার ও ওয়েব ডেভেলপমেন্ট।
-* ✉️ **ইনকোয়ারি ও প্রোজেক্ট অর্ডার:** [https://www.royaltechbd.com/](https://www.royaltechbd.com/)
+# ৩. আজকের ১০৮০×১০৮০ কার্ড জেনারেট
+npm run generate
 
-## 🏷️ কপিরাইট ও ক্রেডিট (Credits)
+# ৪. বাল্ক JSON (database/imports.json) থেকে নতুন বাণী ইমপোর্ট
+npm run import
+```
 
-* **পরিকল্পনা ও উন্নয়ন:** [Royal Technologies](https://www.royaltechbd.com/)
-* **ওয়েবসাইট:** [https://www.royaltechbd.com/](https://www.royaltechbd.com/)
-* **লাইসেন্স:** [MIT License](LICENSE)
+<details>
+<summary>📁 <strong>প্রজেক্ট ডিরেক্টরি স্ট্রাকচার দেখুন</strong></summary>
+
+```text
+Royal Noor/
+├── index.html                  # সাধারণ দর্শকদের ওয়েব ডিরেক্টরি ও কার্ড কাস্টমাইজার
+├── admin.html                  # লোকালহোস্ট অ্যাডমিন প্যানেল (127.0.0.1 Only)
+├── package.json                # কনফিগারেশন ও স্ক্রিপ্টসমূহ
+├── assets/
+│   ├── css/style.css           # রেসপনসিভ ডার্ক/লাইট ইন্টারফেস স্টাইল
+│   ├── js/app.js               # লাইভ সার্চ, মাল্টি-সিলেক্ট ও ক্যানভাস প্রিভিউ লজিক
+│   └── fonts/                  # অফলাইন ফন্ট (Amiri, Hind Siliguri)
+├── api/
+│   └── admin.php               # Laragon PHP লোকাল অ্যাডমিন API
+├── database/
+│   ├── royal_noor.sqlite       # মূল SQLite রিলেশনাল ডাটাবেজ
+│   ├── schema.sql              # ডাটাবেজ টেবিল ও ট্যাক্সোনমি স্কিমা
+│   ├── items.json              # ফ্রন্টএন্ডের জন্য অটো-সিঙ্ক JSON (৪৮৩টি বাণী)
+│   ├── items-data.js           # ব্রাউজার সরাসরি লোডের জন্য JS ভ্যারিয়েন্ট
+│   └── data/                   # কোরআন ও হাদিসের সংকলন মডিউলসমূহ
+├── templates/
+│   └── royal-card.js           # ১০৮০×১০৮০ রয়েল ক্যানভাস রেন্ডারিং ইঞ্জিন (২০×১০)
+├── scripts/
+│   ├── generate-noor.js        # দৈনিক কার্ড ও ক্যাপশন জেনারেটর
+│   ├── db.js                   # SQLite ডাটাবেজ অ্যাডাপ্টার ও এক্সপোর্টার
+│   ├── admin-server.js         # লোকাল অ্যাডমিন সার্ভার (127.0.0.1:3300)
+│   ├── import-data.js          # বাল্ক JSON ইমপোর্টার
+│   └── init-db.js              # ডাটাবেজ ইনিশিয়ালাইজেশন
+├── cards/
+│   ├── today.png               # আজকের জেনারেটেড পোস্ট ইমেজ
+│   ├── today.json              # ক্যাপশন ও মেটাডাটা
+│   ├── today-data.js           # ওয়েবসাইটের জন্য আজকের ডাটা বাইন্ডিং
+│   └── RN-YYYYMMDD-XXXX.png    # দৈনিক আর্কাইভ কার্ডসমূহ
+└── .github/workflows/
+    └── daily-noor.yml          # প্রতিদিন সকাল ০৬:০৫ ও সন্ধ্যা ০৬:০৫ অটো-জেনারেটর
+```
+
+</details>
+
+---
+
+## 🏢 প্রতিষ্ঠানের পরিচিতি ও যোগাযোগ — Royal Technologies
+
+> আপনার ব্যবসা, প্রতিষ্ঠান বা সোশ্যাল মিডিয়া পেজের জন্য কাস্টম **ফেসবুক ও সোশ্যাল অটোমেশন (Make.com / Zapier)**, **এআই কনটেন্ট ও ইমেজ জেনারেটর**, **ওয়েব অ্যাপ্লিকেশন** অথবা **কাস্টম সফটওয়্যার সলিউশন** তৈরি করতে চান? আমাদের অভিজ্ঞ টিম আপনার প্রয়োজন অনুযায়ী পূর্ণাঙ্গ সমাধান প্রদানে প্রস্তুত।
+
+<div align="center">
+
+### 🏛️ Royal Technologies
+*কাস্টম সফটওয়্যার • ওয়েব অ্যাপ্লিকেশন • এআই ও সোশ্যাল মিডিয়া অটোমেশন*
+
+<a href="https://www.royaltechbd.com">
+  <img src="https://img.shields.io/badge/Website-www.royaltechbd.com-093E2F?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Royal Technologies Website" />
+</a>
+<a href="mailto:info@royaltechbd.com">
+  <img src="https://img.shields.io/badge/Email-info%40royaltechbd.com-B8860B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Royal Technologies" />
+</a>
+<img src="https://img.shields.io/badge/Phone-01552333272-162447?style=for-the-badge" alt="Phone: 01552333272" />
+
+<br /><br />
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">#</th>
+      <th align="left">তথ্য (Information)</th>
+      <th align="left">যোগাযোগ ও ঠিকানা (Details)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🏢</td>
+      <td align="left"><strong>প্রতিষ্ঠান</strong></td>
+      <td align="left"><strong>Royal Technologies</strong></td>
+    </tr>
+    <tr>
+      <td align="center">📍</td>
+      <td align="left"><strong>ঠিকানা</strong></td>
+      <td align="left">D - 408, Housing Estate, Kushtia -7000</td>
+    </tr>
+    <tr>
+      <td align="center">📧</td>
+      <td align="left"><strong>ইমেইল</strong></td>
+      <td align="left"><a href="mailto:info@royaltechbd.com">info@royaltechbd.com</a></td>
+    </tr>
+    <tr>
+      <td align="center">🌐</td>
+      <td align="left"><strong>ওয়েবসাইট</strong></td>
+      <td align="left"><a href="https://www.royaltechbd.com">https://www.royaltechbd.com</a></td>
+    </tr>
+    <tr>
+      <td align="center">📞</td>
+      <td align="left"><strong>মোবাইল</strong></td>
+      <td align="left"><code>01552333272</code></td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
+**Royal Noor — আলোর পথে প্রতিদিন**  
+পরিকল্পনা, ডিজাইন ও কারিগরি উন্নয়নে [**Royal Technologies**](https://www.royaltechbd.com) • [MIT License](LICENSE)
+
+</div>
