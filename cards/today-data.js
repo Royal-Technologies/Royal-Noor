@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261213-SCQG",
-  "uid": "RN-H-167",
+  "cardId": "RN-20261214-JBG8",
+  "uid": "RN-H-168",
   "type": "hadith",
-  "title": "সুনানে আন-নাসায়ী",
-  "reference": "সুনানে আন-নাসায়ী : ৩১০৪",
-  "category": "মায়ের সেবায় জান্নাত",
+  "title": "সুনানে আত-তিরমিজী",
+  "reference": "সুনানে আত-তিরমিজী : ৩৫২১",
+  "category": "ক্ষমা ও নিরাপত্তার দোয়া",
   "eventTag": "general",
-  "arabicText": "الْزَمْ رِجْلَهَا فَثَمَّ الْجَنَّةُ",
-  "banglaTranslation": "এক সাহাবী জিহাদে যেতে চাইলে রাসূলুল্লাহ ﷺ বললেন: তোমার মা কি জীবিত আছেন? বললেন: হ্যাঁ। তিনি বললেন: তবে মায়ের সেবায় লেগে থাকো, কেননা তাঁর পায়ের কাছেই জান্নাত।",
-  "layout": "scenic-mountain-twilight",
-  "theme": "classic-ivory",
-  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nالْزَمْ رِجْلَهَا فَثَمَّ الْجَنَّةُ\n\n❝ এক সাহাবী জিহাদে যেতে চাইলে রাসূলুল্লাহ ﷺ বললেন: তোমার মা কি জীবিত আছেন? বললেন: হ্যাঁ। তিনি বললেন: তবে মায়ের সেবায় লেগে থাকো, কেননা তাঁর পায়ের কাছেই জান্নাত। ❞\n— [ সুনানে আন-নাসায়ী : ৩১০৪ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "سَلُوا اللَّهَ العَفْوَ وَالعَافِيَةَ",
+  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: তোমরা আল্লাহর কাছে গুনাহের ক্ষমা এবং দুনিয়া ও আখেরাতের সার্বিক সুস্থতা ও নিরাপত্তা (আফিয়াত) প্রার্থনা কর।",
+  "layout": "scenic-kiswah-night",
+  "theme": "andalusian-olive",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nسَلُوا اللَّهَ العَفْوَ وَالعَافِيَةَ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: তোমরা আল্লাহর কাছে গুনাহের ক্ষমা এবং দুনিয়া ও আখেরাতের সার্বিক সুস্থতা ও নিরাপত্তা (আফিয়াত) প্রার্থনা কর। ❞\n— [ সুনানে আত-তিরমিজী : ৩৫২১ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261213-SCQG.png",
-  "generatedAt": "2026-12-13T13:00:40.538Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261214-JBG8.png",
+  "generatedAt": "2026-12-14T03:40:39.358Z"
 };
