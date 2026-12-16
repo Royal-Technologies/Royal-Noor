@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261216-87XZ",
-  "uid": "RN-H-190",
+  "cardId": "RN-20261217-SO0N",
+  "uid": "RN-H-192",
   "type": "hadith",
-  "title": "সহীহ মুসলিম",
-  "reference": "সহীহ মুসলিম : ২৭৩৪",
-  "category": "উপকারী জ্ঞান ও হালাল রিজিক",
+  "title": "সহীহ বুখারী",
+  "reference": "সহীহ বুখারী : ৪৭৭৭",
+  "category": "দৈনিক তওবা",
   "eventTag": "general",
-  "arabicText": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ ফজরের সালাতের পর দোয়া করতেন: হে আল্লাহ! নিশ্চয়ই আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র হালাল রিজিক এবং কবুলযোগ্য নেক আমল প্রার্থনা করছি।",
-  "layout": "geometric-mandala",
-  "theme": "andalusian-olive",
-  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nاللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا\n\n❝ রাসূলুল্লাহ ﷺ ফজরের সালাতের পর দোয়া করতেন: হে আল্লাহ! নিশ্চয়ই আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র হালাল রিজিক এবং কবুলযোগ্য নেক আমল প্রার্থনা করছি। ❞\n— [ সহীহ মুসলিম : ২৭৩৪ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ، فَإِنِّي أَتُوبُ فِي اليَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ",
+  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: হে মানবজাতি! তোমরা আল্লাহর কাছে তওবা কর; কেননা আমি স্বয়ং দিনে একশত বার আল্লাহর দরবারে তওবা করি।",
+  "layout": "scenic-kiswah-night",
+  "theme": "amethyst-violet",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nيَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ، فَإِنِّي أَتُوبُ فِي اليَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: হে মানবজাতি! তোমরা আল্লাহর কাছে তওবা কর; কেননা আমি স্বয়ং দিনে একশত বার আল্লাহর দরবারে তওবা করি। ❞\n— [ সহীহ বুখারী : ৪৭৭৭ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261216-87XZ.png",
-  "generatedAt": "2026-12-16T11:37:44.290Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261217-SO0N.png",
+  "generatedAt": "2026-12-16T20:58:12.102Z"
 };
