@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261216-F14R",
-  "uid": "RN-H-187",
+  "cardId": "RN-20261216-87XZ",
+  "uid": "RN-H-190",
   "type": "hadith",
-  "title": "সহীহ বুখারী",
-  "reference": "সহীহ বুখারী : ২৩৫৪",
-  "category": "বৃক্ষরোপণের সওয়াব",
+  "title": "সহীহ মুসলিম",
+  "reference": "সহীহ মুসলিম : ২৭৩৪",
+  "category": "উপকারী জ্ঞান ও হালাল রিজিক",
   "eventTag": "general",
-  "arabicText": "مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: কোনো মুসলমান যদি একটি গাছ রোপণ করে কিংবা শস্য ফলায়, অতঃপর তা থেকে কোনো পাখি, মানুষ বা চতুষ্পদ জন্তু খাবার খায়; তবে তা তার জন্য সদকা হিসেবে গণ্য হয়।",
-  "layout": "royal-minimal",
-  "theme": "classic-ivory",
-  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nمَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: কোনো মুসলমান যদি একটি গাছ রোপণ করে কিংবা শস্য ফলায়, অতঃপর তা থেকে কোনো পাখি, মানুষ বা চতুষ্পদ জন্তু খাবার খায়; তবে তা তার জন্য সদকা হিসেবে গণ্য হয়। ❞\n— [ সহীহ বুখারী : ২৩৫৪ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+  "banglaTranslation": "রাসূলুল্লাহ ﷺ ফজরের সালাতের পর দোয়া করতেন: হে আল্লাহ! নিশ্চয়ই আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র হালাল রিজিক এবং কবুলযোগ্য নেক আমল প্রার্থনা করছি।",
+  "layout": "geometric-mandala",
+  "theme": "andalusian-olive",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nاللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا\n\n❝ রাসূলুল্লাহ ﷺ ফজরের সালাতের পর দোয়া করতেন: হে আল্লাহ! নিশ্চয়ই আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র হালাল রিজিক এবং কবুলযোগ্য নেক আমল প্রার্থনা করছি। ❞\n— [ সহীহ মুসলিম : ২৭৩৪ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261216-F14R.png",
-  "generatedAt": "2026-12-16T05:50:30.103Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261216-87XZ.png",
+  "generatedAt": "2026-12-16T11:37:44.290Z"
 };
