@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261218-TLSF",
-  "uid": "RN-H-057",
+  "cardId": "RN-20261219-9EZ8",
+  "uid": "RN-H-198",
   "type": "hadith",
-  "title": "সহীহ মুসলিম",
-  "reference": "সহীহ মুসলিম : ৪০৮",
-  "category": "দরুদ শরীফের ফজিলত",
-  "eventTag": "friday",
-  "arabicText": "مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি আমার ওপর একবার দরুদ পাঠ করে, আল্লাহ তার প্রতি দশটি রহমত নাজিল করেন।",
-  "layout": "scenic-rehal-quran",
-  "theme": "andalusian-olive",
-  "caption": "🕌 জুমু'আ মুবারক\n✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nمَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْرًا\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: যে ব্যক্তি আমার ওপর একবার দরুদ পাঠ করে, আল্লাহ তার প্রতি দশটি রহমত নাজিল করেন। ❞\n— [ সহীহ মুসলিম : ৪০৮ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "title": "সহীহ বুখারী",
+  "reference": "সহীহ বুখারী : ৬৪৬৭",
+  "category": "আল্লাহর রহমতেই মুক্তি",
+  "eventTag": "general",
+  "arabicText": "سَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يَنْجُوَ أَحَدٌ مِنْكُمْ بِعَمَلِهِ، قَالُوا: وَلاَ أَنْتَ؟ قَالَ: وَلاَ أَنَا، إِلَّا أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ",
+  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: তোমরা মধ্যপন্থা অবলম্বন কর এবং সরল পথে অবিচল থাকো। আর জেনে রেখো, কেবল নিজের আমল দিয়ে তোমাদের কেউ মুক্তি পাবে না। সাহাবীরা বললেন: আপনিও নন? তিনি বললেন: আমিও নই, যদি না আল্লাহ আমাকে তাঁর রহমত ও অনুগ্রহ দিয়ে আবৃত করে নেন।",
+  "layout": "scenic-golden-clouds",
+  "theme": "amethyst-violet",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nسَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يَنْجُوَ أَحَدٌ مِنْكُمْ بِعَمَلِهِ، قَالُوا: وَلاَ أَنْتَ؟ قَالَ: وَلاَ أَنَا، إِلَّا أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: তোমরা মধ্যপন্থা অবলম্বন কর এবং সরল পথে অবিচল থাকো। আর জেনে রেখো, কেবল নিজের আমল দিয়ে তোমাদের কেউ মুক্তি পাবে না। সাহাবীরা বললেন: আপনিও নন? তিনি বললেন: আমিও নই, যদি না আল্লাহ আমাকে তাঁর রহমত ও অনুগ্রহ দিয়ে আবৃত করে নেন। ❞\n— [ সহীহ বুখারী : ৬৪৬৭ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261218-TLSF.png",
-  "generatedAt": "2026-12-18T17:37:13.683Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261219-9EZ8.png",
+  "generatedAt": "2026-12-19T04:50:14.664Z"
 };
