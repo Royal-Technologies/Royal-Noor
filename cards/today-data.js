@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261219-9EZ8",
-  "uid": "RN-H-198",
-  "type": "hadith",
-  "title": "সহীহ বুখারী",
-  "reference": "সহীহ বুখারী : ৬৪৬৭",
-  "category": "আল্লাহর রহমতেই মুক্তি",
+  "cardId": "RN-20261219-5W5X",
+  "uid": "RN-Q-001",
+  "type": "quran",
+  "title": "সূরা আল-ফাতিহা",
+  "reference": "সূরা আল-ফাতিহা : ১-২",
+  "category": "হামদ ও শুকরিয়া",
   "eventTag": "general",
-  "arabicText": "سَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يَنْجُوَ أَحَدٌ مِنْكُمْ بِعَمَلِهِ، قَالُوا: وَلاَ أَنْتَ؟ قَالَ: وَلاَ أَنَا، إِلَّا أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ বলেছেন: তোমরা মধ্যপন্থা অবলম্বন কর এবং সরল পথে অবিচল থাকো। আর জেনে রেখো, কেবল নিজের আমল দিয়ে তোমাদের কেউ মুক্তি পাবে না। সাহাবীরা বললেন: আপনিও নন? তিনি বললেন: আমিও নই, যদি না আল্লাহ আমাকে তাঁর রহমত ও অনুগ্রহ দিয়ে আবৃত করে নেন।",
-  "layout": "scenic-golden-clouds",
-  "theme": "amethyst-violet",
-  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nسَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يَنْجُوَ أَحَدٌ مِنْكُمْ بِعَمَلِهِ، قَالُوا: وَلاَ أَنْتَ؟ قَالَ: وَلاَ أَنَا، إِلَّا أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ\n\n❝ রাসূলুল্লাহ ﷺ বলেছেন: তোমরা মধ্যপন্থা অবলম্বন কর এবং সরল পথে অবিচল থাকো। আর জেনে রেখো, কেবল নিজের আমল দিয়ে তোমাদের কেউ মুক্তি পাবে না। সাহাবীরা বললেন: আপনিও নন? তিনি বললেন: আমিও নই, যদি না আল্লাহ আমাকে তাঁর রহমত ও অনুগ্রহ দিয়ে আবৃত করে নেন। ❞\n— [ সহীহ বুখারী : ৬৪৬৭ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+  "banglaTranslation": "পরম করুণাময় অসীম দয়ালু আল্লাহর নামে শুরু করছি। সমস্ত প্রশংসা একমাত্র আল্লাহর জন্য, যিনি সকল সৃষ্টির প্রতিপালক।",
+  "layout": "octagram-medallion",
+  "theme": "classic-ivory",
+  "caption": "✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ\n\n❝ পরম করুণাময় অসীম দয়ালু আল্লাহর নামে শুরু করছি। সমস্ত প্রশংসা একমাত্র আল্লাহর জন্য, যিনি সকল সৃষ্টির প্রতিপালক। ❞\n— [ সূরা আল-ফাতিহা : ১-২ ]\n\n#RoyalNoor #AlorPotheProtidin #QuranDaily #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261219-9EZ8.png",
-  "generatedAt": "2026-12-19T04:50:14.664Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261219-5W5X.png",
+  "generatedAt": "2026-12-19T16:54:03.766Z"
 };
