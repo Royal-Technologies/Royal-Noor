@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20261225-Q9AV",
-  "uid": "RN-H-199",
+  "cardId": "RN-20261225-R9VL",
+  "uid": "RN-H-200",
   "type": "hadith",
   "title": "সহীহ বুখারী",
-  "reference": "সহীহ বুখারী : ৬৩৩৭",
-  "category": "দরুদে ইব্রাহীম",
+  "reference": "সহীহ বুখারী : ৬৩৩৮",
+  "category": "দরুদে ইব্রাহীম (বরকত)",
   "eventTag": "friday",
-  "arabicText": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
-  "banglaTranslation": "রাসূলুল্লাহ ﷺ-এর শেখানো দরুদে ইব্রাহীম: হে আল্লাহ! মুহাম্মদ ﷺ এবং তাঁর পরিবারের ওপর রহমত বর্ষণ করুন, যেভাবে আপনি ইব্রাহীম (আ.) ও তাঁর পরিবারের ওপর রহমত বর্ষণ করেছিলেন; নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত।",
-  "layout": "iznik-tiles",
-  "theme": "andalusian-olive",
-  "caption": "🕌 জুমু'আ মুবারক\n✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ\n\n❝ রাসূলুল্লাহ ﷺ-এর শেখানো দরুদে ইব্রাহীম: হে আল্লাহ! মুহাম্মদ ﷺ এবং তাঁর পরিবারের ওপর রহমত বর্ষণ করুন, যেভাবে আপনি ইব্রাহীম (আ.) ও তাঁর পরিবারের ওপর রহমত বর্ষণ করেছিলেন; নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত। ❞\n— [ সহীহ বুখারী : ৬৩৩৭ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+  "banglaTranslation": "হে আল্লাহ! মুহাম্মদ ﷺ এবং তাঁর পরিবারের ওপর বরকত দান করুন, যেভাবে আপনি বরকত দান করেছিলেন ইব্রাহীম (আ.) ও তাঁর পরিবারের ওপর; নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত।",
+  "layout": "scenic-mountain-twilight",
+  "theme": "midnight-navy",
+  "caption": "🕌 জুমু'আ মুবারক\n✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nاللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ\n\n❝ হে আল্লাহ! মুহাম্মদ ﷺ এবং তাঁর পরিবারের ওপর বরকত দান করুন, যেভাবে আপনি বরকত দান করেছিলেন ইব্রাহীম (আ.) ও তাঁর পরিবারের ওপর; নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত। ❞\n— [ সহীহ বুখারী : ৬৩৩৮ ]\n\n#RoyalNoor #AlorPotheProtidin #HadithOfTheDay #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261225-Q9AV.png",
-  "generatedAt": "2026-12-24T18:37:37.289Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20261225-R9VL.png",
+  "generatedAt": "2026-12-25T05:37:30.174Z"
 };
