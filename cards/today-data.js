@@ -1,18 +1,18 @@
 /** Royal Noor — Today Offline Cache */
 window.ROYAL_NOOR_TODAY = {
-  "cardId": "RN-20270101-M0I0",
-  "uid": "RN-Q-114",
+  "cardId": "RN-20270101-ZLNK",
+  "uid": "RN-Q-149",
   "type": "quran",
-  "title": "সূরা আল-আহযাব",
-  "reference": "সূরা আল-আহযাব : ৫৬",
-  "category": "দুরুদ শরীফের নির্দেশ",
+  "title": "সূরা আল-জুমুআহ",
+  "reference": "সূরা আল-জুমুআহ : ৯",
+  "category": "জুমার নির্দেশ",
   "eventTag": "friday",
-  "arabicText": "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا",
-  "banglaTranslation": "নিশ্চয়ই আল্লাহ ও তাঁর ফেরেশতাগণ নবীর প্রতি সালাত ও রহমত প্রেরণ করেন। হে মুমিনগণ! তোমরাও তাঁর প্রতি একনিষ্ঠভাবে দরুদ ও সালাম পাঠাও।",
-  "layout": "scenic-desert-stars",
-  "theme": "royal-emerald",
-  "caption": "🕌 জুমু'আ মুবারক\n✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nإِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا\n\n❝ নিশ্চয়ই আল্লাহ ও তাঁর ফেরেশতাগণ নবীর প্রতি সালাত ও রহমত প্রেরণ করেন। হে মুমিনগণ! তোমরাও তাঁর প্রতি একনিষ্ঠভাবে দরুদ ও সালাম পাঠাও। ❞\n— [ সূরা আল-আহযাব : ৫৬ ]\n\n#RoyalNoor #AlorPotheProtidin #QuranDaily #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
+  "arabicText": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ",
+  "banglaTranslation": "হে মুমিনগণ! জুমার দিনে যখন সালাতের জন্য ডাকা হয়, তখন তোমরা আল্লাহর স্মরণের দিকে ধাবিত হও এবং কেনাবেচা পরিত্যাগ কর।",
+  "layout": "architectural-pillars",
+  "theme": "andalusian-olive",
+  "caption": "🕌 জুমু'আ মুবারক\n✨ আজকের নূর | Royal Noor — আলোর পথে প্রতিদিন\n\nيَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ\n\n❝ হে মুমিনগণ! জুমার দিনে যখন সালাতের জন্য ডাকা হয়, তখন তোমরা আল্লাহর স্মরণের দিকে ধাবিত হও এবং কেনাবেচা পরিত্যাগ কর। ❞\n— [ সূরা আল-জুমুআহ : ৯ ]\n\n#RoyalNoor #AlorPotheProtidin #QuranDaily #IslamicQuotes #DailyAyah #Hadith #Bangladesh #IslamicReminder",
   "imageUrl": "https://royal-technologies.github.io/Royal-Noor/cards/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20270101-M0I0.png",
-  "generatedAt": "2026-12-31T19:44:05.900Z"
+  "archiveUrl": "https://royal-technologies.github.io/Royal-Noor/cards/RN-20270101-ZLNK.png",
+  "generatedAt": "2027-01-01T06:23:38.291Z"
 };
